@@ -1,0 +1,20 @@
+{
+  "$comment": [
+    "SINGLE SOURCE OF TRUTH for the minimum `agentiqa` CLI version this plugin's skills",
+    "require. Read by hooks/session-start (the outdated-CLI notice) and by",
+    "scripts/check-skill-cli-freshness.mjs. Change it HERE and nowhere else.",
+    "",
+    "BUMP THIS when a skill starts documenting a verb or flag that an older CLI does not",
+    "have. Use the real published version once the release carrying those commands",
+    "lands on the npm `latest` dist-tag,",
+    "and refresh fixtures/cli-help.txt from that build in the same commit."
+  ],
+  "minCliVersion": "1.1.128",
+  "minCliVersionPlaceholder": false,
+  "minCliVersionReason": "Released 2026-11-17 as agentiqa@1.1.128 (npm latest). Adds `review issues` and `review issue <issueId>` (the issues QA Manager files, readable by an agent), which the agentiqa skill now documents in SKILL.md, references/review.md and references/cli.md.",
+  "helpSnapshot": {
+    "path": "fixtures/cli-help.txt",
+    "source": "Published agentiqa@1.1.128 --help (Agentiqa/agentiqa hotfix #4082, merge 9fb435b07).",
+    "refreshWith": "agentiqa --help > fixtures/cli-help.txt 2>&1"
+  }
+}
